@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=Testnet Gateway
+GenericName=Testnet Node Gateway
+GenericName[ru]=Шлюз тестнет-нод
+Comment=Local testnet nodes for 16 blockchains without syncing
+Comment[ru]=Тестнет-ноды шестнадцати блокчейнов на localhost без синхронизации
+Exec=testnet-gateway
+Icon=testnet-gateway
+Terminal=false
+Categories=Development;
+Keywords=bitcoin;blockchain;testnet;rpc;node;crypto;
+StartupNotify=true
+StartupWMClass=Testnet Gateway

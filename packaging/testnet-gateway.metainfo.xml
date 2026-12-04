@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>testnet-gateway</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Testnet Gateway</name>
+  <summary>Local testnet nodes for 16 blockchains without syncing</summary>
+  <summary xml:lang="ru">Тестнет-ноды шестнадцати блокчейнов на localhost без синхронизации</summary>
+  <description>
+    <p>
+      Each local port acts as a testnet node: Bitcoin Core RPC on 6565, Ethereum, Tron, Ripple, EOS,
+      BNB Smart Chain, Polygon, MultiversX, Arbitrum, Hyperliquid, Solana, TON, Cardano and more.
+      Data comes from public indexers and RPC endpoints, so there is nothing to sync and no disk space used.
+    </p>
+    <p xml:lang="ru">
+      Каждый локальный порт ведёт себя как тестнет-нода: RPC Bitcoin Core на 6565, а также Ethereum, Tron, Ripple, EOS,
+      BNB Smart Chain, Polygon, MultiversX, Arbitrum, Hyperliquid, Solana, TON, Cardano и другие. Данные приходят из публичных индексаторов
+      и RPC, поэтому ничего не синхронизируется и место на диске не тратится.
+    </p>
+  </description>
+  <developer>
+    <name>Mikhail Redkin</name>
+  </developer>
+  <launchable type="desktop-id">testnet-gateway.desktop</launchable>
+  <categories>
+    <category>Development</category>
+    <category>Network</category>
+  </categories>
+  <keywords>
+    <keyword>bitcoin</keyword>
+    <keyword>testnet</keyword>
+    <keyword>rpc</keyword>
+  </keywords>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.4.0" date="2026-12-04">
+      <description>
+        <p>English interface by default, Russian available in the settings.</p>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-12-04">
+      <description>
+        <p>Built-in updates: check GitHub releases or install a .deb file, then restart in one click.</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-12-04">
+      <description>
+        <p>Ethereum Sepolia, Polygon Amoy, HyperEVM testnet and Cardano preprod (Rosetta API on top of Koios).</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-12-04">
+      <description>
+        <p>Settings tab, Docker access mode, desktop notifications, themes, Debian package.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-04"/>
+  </releases>
+</component>
